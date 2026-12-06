@@ -57,7 +57,7 @@
       </div>
     </section>
   </main>
-  <footer class="wrap footer"><span>© <span id="year">2026</span> <span translate="no">RewindFS</span></span><a href="mailto:familiazv2016@gmail.com">familiazv2016@gmail.com</a><span data-es="Windows 10 (22H2) y Windows 11" data-en="Windows 10 (22H2) & Windows 11">Windows 10 (22H2) y Windows 11</span></footer>
+  <footer class="wrap footer"><span>© <span id="year">2026</span> <span translate="no">RewindFS</span></span><a href="mailto:familiazv2016@gmail.com">familiazv2016@gmail.com</a><a href="/privacy.html" data-es="Privacidad" data-en="Privacy">Privacidad</a><span data-es="Windows 10 (22H2) y Windows 11" data-en="Windows 10 (22H2) & Windows 11">Windows 10 (22H2) y Windows 11</span></footer>
   <script>
     const buttons=[...document.querySelectorAll('[data-lang]')];
     function setLanguage(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-es][data-en]').forEach(el=>{el.textContent=el.dataset[lang];});document.querySelectorAll('[data-es-aria][data-en-aria]').forEach(el=>el.setAttribute('aria-label',el.dataset[`${lang}Aria`]));buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===lang)));}
@@ -67,4 +67,5 @@
   </script>
 </body>
 </html>
+
 
